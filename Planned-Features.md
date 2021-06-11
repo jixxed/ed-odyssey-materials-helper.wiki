@@ -23,3 +23,9 @@
 
 * Add blueprint engineers
     * Show at the blueprints, which engineers can craft it and whether you unlocked them
+
+* Add localization for game locales
+    * Switch on locale set in header in journal?
+
+* Game overlay
+    * Needs investigation.
