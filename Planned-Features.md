@@ -23,6 +23,15 @@
 * [ ] Add blueprint engineers
     * Show at the blueprints, which engineers can craft it and whether you unlocked them
 
+* [ ] Ordering of Materials
+    * [x] list materials horizontal first (current)
+    * [ ] list materials vertical first (new)
+
+* [ ] Remember settings
+    * Remember screen size
+    * Remember screen state max/min
+    * Remember preferences
+
 * [ ] Add localization for game locales
     * Switch on locale set in header in journal?
 
