@@ -1,6 +1,6 @@
 **Planned features:**
 
-* [ ] Improved filtering and sorting of materials
+* [x] Improved filtering and sorting of materials
     * Allow sorting/displaying on(after filtering):
         * Engineer unlocking, blueprint, irrelevant
         * Relevant(Engineer unlocking incorporated), irrelevant(Engineer unlocking incorporated)
@@ -12,7 +12,6 @@
         * Only required engineer unlocking
         * Blueprint
         * Irrelevant
-    * Checkbox to also apply filters when searching
 
 * [x] Improve updating of application
     * Add uuid so installer can update with remembering existing install path
