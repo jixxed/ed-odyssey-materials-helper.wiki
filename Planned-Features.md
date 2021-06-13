@@ -20,7 +20,7 @@
 * [ ] Add material locations
     * This may be a very big list, so initially only for engineer unlocking materials
 
-* [ ] Add blueprint engineers
+* [x] Add blueprint engineers
     * Show at the blueprints, which engineers can craft it and whether you unlocked them
 
 * [ ] Ordering of Materials
