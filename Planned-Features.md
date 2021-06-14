@@ -27,7 +27,7 @@
     * [x] list materials horizontal first (current)
     * [ ] list materials vertical first (new)
 
-* [ ] Remember settings
+* [x] Remember settings
     * Remember screen size
     * Remember screen state max/min
     * Remember preferences
