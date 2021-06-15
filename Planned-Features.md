@@ -39,4 +39,3 @@
     * Needs investigation.
 
 * [ ] Dark mode
-    * Needs investigation.
