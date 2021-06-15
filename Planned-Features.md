@@ -39,3 +39,8 @@
     * Needs investigation.
 
 * [ ] Dark mode
+    * https://stackoverflow.com/questions/49159286/make-a-dark-mode-with-javafx
+* [ ] Wishlist
+    * "Add to wishlist" button on blueprints
+    * New selectable main view with only selected blueprints and sum of materials
+    * Option to remove items from the wishlist
