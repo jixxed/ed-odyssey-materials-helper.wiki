@@ -37,3 +37,6 @@
 
 * [ ] Game overlay
     * Needs investigation.
+
+* [ ] Dark mode
+    * Needs investigation.
