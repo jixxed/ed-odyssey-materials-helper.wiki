@@ -19,6 +19,7 @@
 
 * [ ] Add material locations
     * This may be a very big list, so initially only for engineer unlocking materials
+    * [ ] Add material locations based on datamining EDDN
 
 * [x] Add blueprint engineers
     * Show at the blueprints, which engineers can craft it and whether you unlocked them
@@ -32,15 +33,15 @@
     * Remember screen state max/min
     * Remember preferences
 
-* [ ] Add localization for game locales
-    * Switch on locale set in header in journal?
+* [x] Add localization for game locales
 
 * [ ] Game overlay
     * Needs investigation.
 
-* [ ] Dark mode
+* [x] Dark mode
     * https://stackoverflow.com/questions/49159286/make-a-dark-mode-with-javafx
-* [ ] Wishlist
+
+* [x] Wishlist
     * "Add to wishlist" button on blueprints
     * New selectable main view with only selected blueprints and sum of materials
     * Option to remove items from the wishlist
