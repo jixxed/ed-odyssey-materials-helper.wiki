@@ -46,7 +46,7 @@
     * New selectable main view with only selected blueprints and sum of materials
     * Option to remove items from the wishlist
 
-* [x] Auto remove items from wishlist after crafting
+* [ ] Auto remove items from wishlist after crafting
 
 * [x] Commander selection
 
