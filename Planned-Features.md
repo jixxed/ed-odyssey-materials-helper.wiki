@@ -24,9 +24,9 @@
 * [x] Add blueprint engineers
     * Show at the blueprints, which engineers can craft it and whether you unlocked them
 
-* [ ] Ordering of Materials
+* [x] Ordering of Materials
     * [x] list materials horizontal first (current)
-    * [ ] list materials vertical first (new)
+    * [x] list materials vertical first (new)
 
 * [x] Remember settings
     * Remember screen size
@@ -45,3 +45,10 @@
     * "Add to wishlist" button on blueprints
     * New selectable main view with only selected blueprints and sum of materials
     * Option to remove items from the wishlist
+
+* [x] Commander selection
+
+* [x] Other
+    * [x] lombok support
+    * [x] logging framework
+    * [ ] linux/proton support/build targets
